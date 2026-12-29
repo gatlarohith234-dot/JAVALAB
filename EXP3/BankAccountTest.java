@@ -8,7 +8,7 @@ public class BankAccountTest {
 
        // Test Case 1: Create account
 
-       BankAccount account = new BankAccount("rohith", 5000);
+       BankAccount account = new BankAccount("ROHITH", 5000);
 
  
 
@@ -50,7 +50,7 @@ public class BankAccountTest {
 
        // Test Case 6: Negative initial balance
 
-       BankAccount account2 = new BankAccount("sridhar", -1000);
+       BankAccount account2 = new BankAccount("SRIDHAR", -1000);
 
        System.out.println("Second Account Balance: " + account2.getBalance());
 
